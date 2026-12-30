@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the software and the paper."
+type: software
+title: "Cancellation timing and MRI scheduling: a predictive and prescriptive analytics framework"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: "Kaufman Milo"
+    given-names: "Liat"
+preferred-citation:
+  type: article
+  title: "A Predictive and Prescriptive Analytics Framework for Cancellation Timing and Magnetic Resonance Imaging Scheduling"
+  status: submitted
+  authors:
+    - family-names: "Kaufman Milo"
+      given-names: "Liat"
+    - family-names: "Bukchin"
+      given-names: "Yossi"
+    - family-names: "Barnea"
+      given-names: "Royi"
+    - family-names: "Rabin"
+      given-names: "Neta"

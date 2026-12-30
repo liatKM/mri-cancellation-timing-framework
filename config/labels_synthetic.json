@@ -1,0 +1,17 @@
+{
+ "_note": "Labels of the synthetic dataset. The labels of the original records identify facilities and are not published; they are supplied with the data when access is approved.",
+ "hospital_facility": "Hospital unit",
+ "mobile_units": "Mobile unit",
+ "closed_site": "Site C",
+ "dedicated_scanners": ["Open MRI", "Biopsy"],
+ "biopsy_marker": "Biopsy",
+ "columns_to_drop": [],
+ "health_funds": {"F1": "Fund 1", "F2": "Fund 2", "F3": "Fund 3"},
+ "largest_health_fund": "Fund 1",
+ "procedures": {"MRI-KNEE": "Knee", "MRI-HEAD": "Head", "MRI-LSPINE": "Lumbar spine", "MRI-CSPINE": "Cervical spine",
+                "MRI-SHOULDER": "Shoulder", "MRI-PROSTATE": "Prostate", "MRI-ABDOMEN": "Upper Abdomen",
+                "MRI-ANKLE": "Ankle", "MRI-HIP": "Hip", "MRI-FOOT": "Foot"},
+ "sex": {"M": "Male", "F": "Female"},
+ "sex_unknown": ["U", "UNK"],
+ "time_zone": "UTC"
+}
